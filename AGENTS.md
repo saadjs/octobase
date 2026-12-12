@@ -1,4 +1,4 @@
-# AGENTS.md
+# octobase
 
 `Octobase` is a WXT + React browser extension that replaces GitHub's logged-in homepage with a read-only, actionable dashboard.
 
@@ -97,3 +97,7 @@ Stack: WXT, React 19, TypeScript, Tailwind v4, shadcn, TanStack Query, valibot, 
 
 The local `anti-slop` oxlint plugin errors on patterns beyond the usual rules: `unknown` parameters/returns/aliases, unsafe dictionary types, chained or widen-then type assertions, runtime `typeof` narrowing, `Reflect` access, and object-bag parameters. Type assertions require a short safety comment. See `tools/oxlint/anti-slop/rules/` for a rule's exact condition.
 </important>
+
+## Check the result
+
+For changes to extension storage, check a fresh installation and an existing profile with saved data. Report which browsers you exercised.
